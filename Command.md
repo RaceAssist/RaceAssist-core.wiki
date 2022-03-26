@@ -93,7 +93,7 @@ permission: `RaceAssist.commands.setting.delete`<br>
 `/ra setting copy <raceId_1> <raceId_2>` レース1のsheetId、賭けリスト以外をすべてコピーします  <br>
 permission: `RaceAssist.commands.setting.copy`<br>
 
-### staff
+### Staff
 `/ra setting staff add <raceId> <Player>` スタッフを追加します  <br>
 `/ra setting staff remove <raceId> <Player>` スタッフを削除します  <br>
 `/ra setting staff lista <raceId> <Player>` スタッフを表示します  <br>
