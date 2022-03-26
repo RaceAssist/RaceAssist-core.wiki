@@ -1,4 +1,4 @@
-### Audience 
+## Audience 
 `/ra audience join <raceId>`  観客に自分を追加します  <br>
 permission: `RaceAssist.commands.audience.join`<br>
 
@@ -8,7 +8,7 @@ permission: `RaceAssist.commands.audience.leave`<br>
 `/ra audience list <raceId>` 観客の一覧を表示  <br>
 permission: `RaceAssist.commands.audience.list`<br>
 
-### Bet  
+## Bet  
 
 `/ra bet can <raceId> on/off` 対象のレースに対して賭けが可能か変更します  <br>
 permission: `RaceAssist.commands.bet.can`<br>
@@ -38,7 +38,7 @@ permission: `RaceAssist.commands.bet.remove`<br>
 permission: `RaceAssist.commands.bet.sheet`<br>
 `https://docs.google.com/spreadsheets/d/***********/edit#gid=0`  *****の部分をSheetIDに入力 
 
-### Place 
+## Place 
 
 `/ra place reverse <raceId>`  レースの走行方向の向きを反転  <br>
 permission: `RaceAssist.commands.place.reverse`<br>
@@ -58,7 +58,7 @@ permission: `RaceAssist.commands.place.set`<br>
 `/ra place finish` 上記の設定の終了  <br>
 permission: `RaceAssist.commands.place.finish`<br>
 
-### Player  
+## Player  
 
 `/ra player add <raceId> <Player>`  騎手を追加  <br>
 permission: `RaceAssist.commands.player.add`<br>
@@ -72,7 +72,7 @@ permission: `RaceAssist.commands.player.delete`<br>
 `/ra player list <raceId>`  騎手の一覧を表示  <br>
 permission: `RaceAssist.commands.player.list`<br>
 
-### Race 
+## Race 
 
 `/ra race start <raceId>`  レースを開始  <br>
 permission: `RaceAssist.commands.race.start`<br>
@@ -93,7 +93,7 @@ permission: `RaceAssist.commands.setting.delete`<br>
 `/ra setting copy <raceId_1> <raceId_2>` レース1のsheetId、賭けリスト以外をすべてコピーします  <br>
 permission: `RaceAssist.commands.setting.copy`<br>
 
-### Staff
+## Staff
 `/ra setting staff add <raceId> <Player>` スタッフを追加します  <br>
 `/ra setting staff remove <raceId> <Player>` スタッフを削除します  <br>
 `/ra setting staff lista <raceId> <Player>` スタッフを表示します  <br>
