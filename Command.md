@@ -83,7 +83,7 @@ permission: `RaceAssist.commands.race.debug`<br>
 `/ra race stop <raceId>`  レースの停止  <br>
 permission: `RaceAssist.commands.race.stop`<br>
 
-### Setting
+## Setting
 `/ra setting create <raceId>`  レースの作成  <br>
 permission: `RaceAssist.commands.setting.create`<br>
 
