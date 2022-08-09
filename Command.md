@@ -133,10 +133,6 @@ permission : `raceassist.commands.setting.staff` <br>
 permission : `raceassist.command.help` <br>
 ヘルプを表示します
 
-`ra help <tag>` <br>
-permission : `raceassist.command.help` <br>
-タグ(Audience , Place など )のヘルプを表示します
-
 ## Horse
 `ra horse ownerDelete` <br>
 permission : `raceassist.command.ownerdelete` <br>
