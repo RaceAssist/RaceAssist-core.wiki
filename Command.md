@@ -1,106 +1,143 @@
-## Audience 
-` ra audience join <raceId> ` <br>
-permission: ` RaceAssist.commands.audience.join ` <br>
+## Audience
+`ra audience join <raceId>` <br>
+permission : `raceassist.commands.audience.join` <br>
+観客に自分を追加します
 
-` ra audience leave <raceId> ` <br>
-permission: ` RaceAssist.commands.audience.leave ` <br>
+`ra audience leave <raceId>` <br>
+permission : `raceassist.commands.audience.leave` <br>
+観客から自分を削除します
 
-` ra audience list <raceId> ` <br>
-permission: ` RaceAssist.commands.audience.list ` <br>
+`ra audience list <raceId>` <br>
+permission : `raceassist.commands.audience.list` <br>
+観客の一覧を表示
 
 ## Place
-` ra place central <raceId> ` <br>
-permission: ` RaceAssist.commands.place.central ` <br>
+`ra place central <raceId>` <br>
+permission : `raceassist.commands.place.central` <br>
+レースの中心点を設定
 
-` ra place degree <raceId> ` <br>
-permission: ` RaceAssist.commands.place.degree ` <br>
+`ra place degree <raceId>` <br>
+permission : `raceassist.commands.place.degree` <br>
+レースのゴールの角度を設定(立っている場所基準90度刻み)
 
-` ra place finish ` <br>
-permission: ` RaceAssist.commands.place.finish ` <br>
+`ra place finish` <br>
+permission : `raceassist.commands.place.finish` <br>
+レースの内周、外周の設定の終了
 
-` ra place lap <raceId> <lap> ` <br>
-permission: ` RaceAssist.commands.place.lap ` <br>
+`ra place lap <raceId> <lap>` <br>
+permission : `raceassist.commands.place.lap` <br>
+レースのラップ数を指定
 
-` ra place reverse <raceId> ` <br>
-permission: ` RaceAssist.commands.place.reverse ` <br>
+`ra place reverse <raceId>` <br>
+permission : `raceassist.commands.place.reverse` <br>
+レースの走行方向の向きを反転
 
-` ra place set <raceId> <type> ` <br>
-permission: ` RaceAssist.commands.place.set ` <br>
+`ra place set <raceId> <type>` <br>
+permission : `raceassist.commands.place.set` <br>
+レース場の内周、外周を指定
 
 ## Player
-` ra player add <raceId> <playerName> ` <br>
-permission: ` RaceAssist.commands.player.add ` <br>
+`ra player add <raceId> <playerName>` <br>
+permission : `raceassist.commands.player.add` <br>
+騎手を追加
 
-` ra player delete <raceId> ` <br>
-permission: ` RaceAssist.commands.player.delete ` <br>
+`ra player delete <raceId>` <br>
+permission : `raceassist.commands.player.delete` <br>
+騎手をすべて削除
 
-` ra player list <raceId> ` <br>
-permission: ` RaceAssist.commands.player.list ` <br>
+`ra player list <raceId>` <br>
+permission : `raceassist.commands.player.list` <br>
+騎手の一覧を表示
 
-` ra player remove <raceId> <playerName> ` <br>
-permission: ` RaceAssist.commands.player.remove ` <br>
+`ra player remove <raceId> <playerName>` <br>
+permission : `raceassist.commands.player.remove` <br>
+騎手を削除
 
 ## Race
-` ra race start <raceId> ` <br>
-permission: ` RaceAssist.commands.race.start ` <br>
+`ra race start <raceId>` <br>
+permission : `raceassist.commands.race.start` <br>
+レースを開始
 
-` ra race stop <raceId> ` <br>
-permission: ` RaceAssist.commands.race.stop ` <br>
+`ra race stop <raceId>` <br>
+permission : `raceassist.commands.race.stop` <br>
+レースの停止
 
-` ra race debug <raceId> ` <br>
-permission: ` RaceAssist.commands.race.debug ` <br>
+`ra race debug <raceId>` <br>
+permission : `raceassist.commands.race.debug` <br>
+レースのデバッグ
 
 ## Bet
-` ra bet can <raceId> <type> ` <br>
-permission: ` RaceAssist.commands.bet.can ` <br>
+`ra bet can <raceId> <type>` <br>
+permission : `raceassist.commands.bet.can` <br>
+対象のレースに対して賭けが可能か変更します
 
-` ra bet delete <raceId> ` <br>
-permission: ` RaceAssist.commands.bet.delete ` <br>
+`ra bet delete <raceId>` <br>
+permission : `raceassist.commands.bet.delete` <br>
+賭けを削除します
 
-` ra bet list <raceId> ` <br>
-permission: ` RaceAssist.commands.bet.list ` <br>
+`ra bet list <raceId>` <br>
+permission : `raceassist.commands.bet.list` <br>
+賭けの一覧を表示します
 
-` ra bet open <raceId> ` <br>
-permission: ` RaceAssist.commands.bet.open ` <br>
+`ra bet open <raceId>` <br>
+permission : `raceassist.commands.bet.open` <br>
+賭けをすることのできる画面を開くことができます
 
-` ra bet rate <raceId> <rate> ` <br>
-permission: ` RaceAssist.commands.bet.rate ` <br>
+`ra bet rate <raceId> <rate>` <br>
+permission : `raceassist.commands.bet.rate` <br>
+賭けのレートを変更します
 
-` ra bet revert all <raceId> ` <br>
-permission: ` RaceAssist.commands.bet.revert.all ` <br>
+`ra bet revert all <raceId>` <br>
+permission : `raceassist.commands.bet.revert.all` <br>
+すべての人に返金します
 
-` ra bet revert row <raceId> <row> ` <br>
-permission: ` RaceAssist.commands.bet.revert.row ` <br>
+`ra bet revert row <raceId> <row>` <br>
+permission : `raceassist.commands.bet.revert.row` <br>
+指定した番号の賭けを返金
 
-` ra bet sheet <raceId> <sheet> ` <br>
-permission: ` RaceAssist.commands.bet.sheet ` <br>
+`ra bet sheet <raceId> <sheet>` <br>
+permission : `raceassist.commands.bet.sheet` <br>
+spreadsheetを登録します
 
-` ra bet return <raceId> <playerName> ` <br>
-permission: ` RaceAssist.commands.bet.return.jockey ` <br>
+`ra bet return <raceId> <playerName>` <br>
+permission : `raceassist.commands.bet.return.jockey` <br>
+払い戻しを行います
 
 ## Setting
-` ra setting create <raceId> ` <br>
-permission: ` RaceAssist.commands.setting.create ` <br>
+`ra setting create <raceId>` <br>
+permission : `raceassist.commands.setting.create` <br>
+レースの作成
 
-` ra setting delete <raceId> ` <br>
-permission: ` RaceAssist.commands.setting.delete ` <br>
+`ra setting delete <raceId>` <br>
+permission : `raceassist.commands.setting.delete` <br>
+レースの削除
 
-` ra setting copy <raceId_1> <raceId_2> ` <br>
-permission: ` RaceAssist.commands.setting.copy ` <br>
+`ra setting copy <raceId_1> <raceId_2>` <br>
+permission : `raceassist.commands.setting.copy` <br>
+レース1のsheetId、賭けリスト以外をすべてコピーします
 
-` ra setting staff remove <raceId> <playerName> ` <br>
-permission: ` raceassist.commands.setting.staff ` <br>
+`ra setting staff add <raceId> <playerName>` <br>
+permission : `raceassist.commands.setting.staff` <br>
+スタッフを追加します
 
-` ra setting staff add <raceId> <playerName> ` <br>
-permission: ` raceassist.commands.setting.staff ` <br>
+`ra setting staff list <raceId>` <br>
+permission : `raceassist.commands.setting.staff` <br>
+スタッフを削除します
 
-` ra setting staff list <raceId> ` <br>
-permission: ` raceassist.commands.setting.staff ` <br>
+`ra setting staff remove <raceId> <playerName>` <br>
+permission : `raceassist.commands.setting.staff` <br>
+スタッフを表示します
 
 ## Help
-` ra help ` <br>
-permission: ` raceassist.command.help ` <br>
+`ra help` <br>
+permission : `raceassist.command.help` <br>
+ヘルプを表示します
+
+`ra help <tag>` <br>
+permission : `raceassist.command.help` <br>
+タグ(Audience , Place など )のヘルプを表示します
 
 ## Horse
-` ra horse ownerDelete ` <br>
-permission: ` raceassist.command.ownerdelete ` <br>
+`ra horse ownerDelete` <br>
+permission : `raceassist.command.ownerdelete` <br>
+現在見ている自分の馬のオーナーを削除します
